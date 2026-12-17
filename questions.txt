@@ -1,0 +1,11 @@
+who won the prem last year?,arsenal,man city,man united,chealsea,1
+capital of England?,Canberra,london,Melbourne,Tokyo,2
+What is 5 x 10?,50,57,8,14,1
+What is the fifth month of the year?,April,May,June,July,2
+What is the smallest planet in our solar system?,Saturn,Neptune,mercury,Venus,3
+Where is the stonehenge?,India,England,Scotland,Canada,2
+What grows the slowest?,Hair,Toenail,Skin,Eyebrows,2
+Which is the tallest mountain in the world?,Mount Kilimanjaro,Mount Denali,Mount Fuji,Mount Everest,4
+Which planet is known as the red planet?,Venus,Mars,Earth,Jupiter,2
+Which part of the body is the size of a pea?,Brain,Teeth,Nose,Eyes,1
+What is Thomas Edison most famous for inventing?,cooker,Lightbulb,Hair Dryer,Fan,2
